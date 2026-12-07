@@ -1,5 +1,31 @@
 # Changelog
 
+## [2.15.0](https://github.com/webhippie/redirects/compare/v2.14.0...v2.15.0) (2026-12-07)
+
+* automated release update [skip ci] ([2c6a5dc](https://github.com/webhippie/redirects/commit/2c6a5dc174973562bd5045b6d9311b8d56c0fb8c))
+* automated release update [skip ci] ([cf2e933](https://github.com/webhippie/redirects/commit/cf2e9337ff7008d7f627585b512cad08da331c07))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#446](https://github.com/webhippie/redirects/issues/446)) ([295cf5b](https://github.com/webhippie/redirects/commit/295cf5b442efa745b049a9cc7a3f57234b8397b7))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([#444](https://github.com/webhippie/redirects/issues/444)) ([a6b6545](https://github.com/webhippie/redirects/commit/a6b65451dd955d8c4ec4aa5f4f7687151aff896d))
+* **mise:** update dependency cosign to v3.1.5 ([#437](https://github.com/webhippie/redirects/issues/437)) ([bf75bcc](https://github.com/webhippie/redirects/commit/bf75bccbaa609572bd36f93be77608ed8f0a02c8))
+* **mise:** update dependency cosign to v3.1.6 ([#438](https://github.com/webhippie/redirects/issues/438)) ([4a428af](https://github.com/webhippie/redirects/commit/4a428afe4a80e0186548df9d3780690b4f6b4161))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.31.4 ([#436](https://github.com/webhippie/redirects/issues/436)) ([acdb930](https://github.com/webhippie/redirects/commit/acdb93085cbb28e746afeb9204e539196f58d1df))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#440](https://github.com/webhippie/redirects/issues/440)) ([598b2da](https://github.com/webhippie/redirects/commit/598b2da97df4f8de40fa4cb85d2eb4b01cb95082))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([ab31d17](https://github.com/webhippie/redirects/commit/ab31d17fcaeeda09c91e77e6acd909f4cd502c9e))
+* **mise:** update dependency goreleaser to v2.20.4 ([#445](https://github.com/webhippie/redirects/issues/445)) ([398ce46](https://github.com/webhippie/redirects/commit/398ce46c5b1c8cb2a527d5e9bcae82b96171804d))
+* **mise:** update dependency goreleaser to v2.20.5 ([#449](https://github.com/webhippie/redirects/issues/449)) ([561f2f2](https://github.com/webhippie/redirects/commit/561f2f2cdfb69d7387a1955f0cd723411feb984c))
+* **mise:** update dependency hugo to v0.171.0 ([#441](https://github.com/webhippie/redirects/issues/441)) ([16452a3](https://github.com/webhippie/redirects/commit/16452a39d6abc8d09e5aed78a91c19e7987da7dd))
+* **mise:** update dependency hugo to v0.171.1 ([#448](https://github.com/webhippie/redirects/issues/448)) ([c89f121](https://github.com/webhippie/redirects/commit/c89f121b11b2b005aed99e0b3be87c8f5a642a99))
+* **mise:** update dependency prek to v0.5.12 ([#439](https://github.com/webhippie/redirects/issues/439)) ([806c6b0](https://github.com/webhippie/redirects/commit/806c6b0f64bd2c93dc49b68f3553d2003ed76735))
+* **mise:** update dependency prek to v0.6.0 ([#442](https://github.com/webhippie/redirects/issues/442)) ([0bc905f](https://github.com/webhippie/redirects/commit/0bc905fc0915c4ad3a849954684239653bf85480))
+* **mise:** update dependency prek to v0.6.1 ([#450](https://github.com/webhippie/redirects/issues/450)) ([f55f55a](https://github.com/webhippie/redirects/commit/f55f55ac0b37b438998ba7116d9e5e789e3fa62b))
+* **mise:** update dependency task to v3.55.0 ([#443](https://github.com/webhippie/redirects/issues/443)) ([015ffb9](https://github.com/webhippie/redirects/commit/015ffb9ca12cf975508db721b1c2fc29750d603f))
+
 ## [2.14.0](https://github.com/webhippie/redirects/compare/v2.13.4...v2.14.0) (2026-11-23)
 
 * automated release update [skip ci] ([8c2c7e8](https://github.com/webhippie/redirects/commit/8c2c7e8af5b07b58811f1c7dc8fe9c635bbd45e8))
