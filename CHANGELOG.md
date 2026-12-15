@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.15.1](https://github.com/webhippie/redirects/compare/v2.15.0...v2.15.1) (2026-12-15)
+
+* automated release update [skip ci] ([5bf3253](https://github.com/webhippie/redirects/commit/5bf32534fdaa0a7f4b306fb034e32d060f07ebb7))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#459](https://github.com/webhippie/redirects/issues/459)) ([a9c1464](https://github.com/webhippie/redirects/commit/a9c146466c66358694b4ea87d64399961c941654))
+
+### Dependencies
+
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.3 ([#457](https://github.com/webhippie/redirects/issues/457)) ([18c431e](https://github.com/webhippie/redirects/commit/18c431e3161d8889035ac865be0f265c757d2a4f))
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#454](https://github.com/webhippie/redirects/issues/454)) ([fe13fdf](https://github.com/webhippie/redirects/commit/fe13fdfc111b2adf6f1e02faa0c420ab218c214e))
+* **mise:** update dependency go to v1.27.5 ([#452](https://github.com/webhippie/redirects/issues/452)) ([b245d6f](https://github.com/webhippie/redirects/commit/b245d6fb799ee037597c4c3a6a6830c0532b070d))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#456](https://github.com/webhippie/redirects/issues/456)) ([d77099e](https://github.com/webhippie/redirects/commit/d77099e16ed5eff3d9cfea9a78a8a18c50443140))
+* **mise:** update dependency goreleaser to v2.20.6 ([#458](https://github.com/webhippie/redirects/issues/458)) ([e641979](https://github.com/webhippie/redirects/commit/e641979c28375188434fee7880b865f1fb323ad1))
+* **mise:** update dependency hugo to v0.171.2 ([#451](https://github.com/webhippie/redirects/issues/451)) ([c5d59e2](https://github.com/webhippie/redirects/commit/c5d59e2319b86b6bb1cc91251d2158de7486841a))
+* **mise:** update dependency hugo to v0.172.0 ([#455](https://github.com/webhippie/redirects/issues/455)) ([a913c08](https://github.com/webhippie/redirects/commit/a913c0862ce68732dba8578560faf5023337ed88))
+* **mise:** update dependency hugo to v0.172.1 ([#460](https://github.com/webhippie/redirects/issues/460)) ([16c5ac1](https://github.com/webhippie/redirects/commit/16c5ac149e7c746fcffc3d98e34ac46978d87c5b))
+* **mise:** update dependency hugo to v0.172.2 ([#461](https://github.com/webhippie/redirects/issues/461)) ([24d9c28](https://github.com/webhippie/redirects/commit/24d9c28a2bc6f56ac1b9a559fc0ca9f6280e9aea))
+* **mise:** update dependency hugo to v0.172.3 ([#462](https://github.com/webhippie/redirects/issues/462)) ([be23949](https://github.com/webhippie/redirects/commit/be23949b4451877a5cdb9b5a8835e690999f16ae))
+* **patch:** update golang docker tag to v1.27.5 ([#453](https://github.com/webhippie/redirects/issues/453)) ([428505d](https://github.com/webhippie/redirects/commit/428505dc0e1c672ed75d64f0ba1a6cf7849242bb))
+
 ## [2.15.0](https://github.com/webhippie/redirects/compare/v2.14.0...v2.15.0) (2026-12-07)
 
 * automated release update [skip ci] ([2c6a5dc](https://github.com/webhippie/redirects/commit/2c6a5dc174973562bd5045b6d9311b8d56c0fb8c))
