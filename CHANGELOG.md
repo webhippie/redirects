@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.15.2](https://github.com/webhippie/redirects/compare/v2.15.1...v2.15.2) (2026-12-21)
+
+* automated release update [skip ci] ([2513d07](https://github.com/webhippie/redirects/commit/2513d0736121e06f04f865132570928cbcb9cdad))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 5cae533 ([#464](https://github.com/webhippie/redirects/issues/464)) ([71da8ea](https://github.com/webhippie/redirects/commit/71da8ea448f07e60d53415020b98804ac930a5b8))
+* **deps:** update docker digests ([#466](https://github.com/webhippie/redirects/issues/466)) ([596f21e](https://github.com/webhippie/redirects/commit/596f21eb196c248c6f84476c955a191ffae1f033))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#468](https://github.com/webhippie/redirects/issues/468)) ([9642a97](https://github.com/webhippie/redirects/commit/9642a973999b1baa48d58b8a18f9a76af4add807))
+* **deps:** update golang:1.27.5-alpine docker digest to e721a25 ([#465](https://github.com/webhippie/redirects/issues/465)) ([ae7ce1c](https://github.com/webhippie/redirects/commit/ae7ce1c405d63afb2d29c1f1aeca96338d5869a4))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.7 ([#469](https://github.com/webhippie/redirects/issues/469)) ([a187439](https://github.com/webhippie/redirects/commit/a187439ca05f277e70352a0a9d5ec36c414f257f))
+* **mise:** update dependency github:sass/dart-sass to v2 ([#467](https://github.com/webhippie/redirects/issues/467)) ([cd1f864](https://github.com/webhippie/redirects/commit/cd1f864eecf4a0623abe66565b383e7038aff571))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#471](https://github.com/webhippie/redirects/issues/471)) ([0df8cd2](https://github.com/webhippie/redirects/commit/0df8cd2e9da7edd8de85ff60918bc7133ffeb01e))
+* **mise:** update dependency hugo to v0.172.4 ([#470](https://github.com/webhippie/redirects/issues/470)) ([f50a815](https://github.com/webhippie/redirects/commit/f50a8159c1bdf27a9734ea796932434be0bc59f9))
+
 ## [2.15.1](https://github.com/webhippie/redirects/compare/v2.15.0...v2.15.1) (2026-12-15)
 
 * automated release update [skip ci] ([5bf3253](https://github.com/webhippie/redirects/commit/5bf32534fdaa0a7f4b306fb034e32d060f07ebb7))
